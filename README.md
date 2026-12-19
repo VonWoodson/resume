@@ -2,9 +2,7 @@
 
 **AI/ML Software Engineer**
 
-[matthew.d.woodson@gmail.com](mailto:matthew.d.woodson@gmail.com) · [+1 586-703-6823](tel:+15867036823)
-
-[Download the PDF](./Matthew%20Woodson%20Resume%20Oct2026.pdf)
+[matthew.d.woodson@gmail.com](mailto:matthew.d.woodson@gmail.com)
 
 AI/ML Software Engineer with 12+ years developing embedded systems all the way to agentic AI data pipelines. Demonstrated ability to lead engineering teams and deliver software and systems that directly address core user and stakeholder needs. Expertise spans MLOps, data warehousing, data processing pipelines, LLM/AI-agent powered data analysis, and evaluation systems.
 
@@ -17,9 +15,15 @@ AI/ML Software Engineer with 12+ years developing embedded systems all the way t
 
 ## Experience
 
+### AvidXChange
+
+**AI Engineer** · Dec 2026–Present
+
+- Improving AI-powered document recognition solutions for AvidCapture.
+
 ### Ford Motor Company
 
-**Senior AI/ML Engineer** · May 2025–Present
+**Senior AI/ML Engineer** · May 2025–Nov 2026
 
 - Architected and currently deploying AI agents to triage BlueCruise autonomous driving events. Developed custom tools for the agent, including mapping tools, GIS queries, data extraction tools, and deterministic event analysis tools to increase accuracy.
 - Develop agentic and LLM output evaluations to improve accuracy of data analysis and detect hallucinations.
